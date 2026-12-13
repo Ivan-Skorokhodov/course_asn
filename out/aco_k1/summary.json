@@ -1,0 +1,28 @@
+{
+  "experiment": "exhaustive_k1_variant_a",
+  "created_at_utc": "2026-12-13T13:01:31.888380+00:00",
+  "model_dir": "data/variant_a",
+  "model_operation": "aco_variant_a_full_transit_graph_node_delay",
+  "model_built_at_utc": "2026-12-13T12:07:00.941706+00:00",
+  "dns_asn": 43832,
+  "k": 1,
+  "candidate_count": 35339,
+  "objective_sources": 3590,
+  "objective_requests_per_day": 3522929484,
+  "excluded_unreachable_sources": 7,
+  "baseline_mean_rtt_ms": 49.06662463751025,
+  "best_asn": 7195,
+  "best_objective_mean_rtt_ms": 47.79868172764936,
+  "best_improvement_ms": 1.267942909860892,
+  "best_improvement_pct": 2.584124991739457,
+  "candidates_with_positive_improvement": 6493,
+  "ranked_csv": "k1_all_candidates.csv",
+  "verification": [
+    {
+      "asn": 7195,
+      "passed": true,
+      "absolute_difference_ms": 2.1316282072803006e-14
+    }
+  ],
+  "note": "A complete k=1 search, not ACO. All source weights, vertex delays and the baseline-reachable source set are held fixed. No penalty for unreachable sources. RTT is synthetic."
+}
