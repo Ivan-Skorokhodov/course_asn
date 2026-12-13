@@ -16,3 +16,4 @@ data/pruned/*
 !data/pruned/metadata.json
 out/asn_requests/
 data/top99/
+data/variant_a/
