@@ -1,0 +1,24 @@
+{
+  "study": "aco_one_factor_at_a_time_v1",
+  "finished_at_utc": "2026-12-13T14:22:47.700318+00:00",
+  "number_of_configs": 10,
+  "number_of_runs": 100,
+  "model_dir": "/home/skor/as_csr_project/data/variant_a",
+  "k": 5,
+  "target_rtt_ms": null,
+  "best_observed_rtt_ms": 46.6146383009811,
+  "plots": [
+    "plots/quality_alpha.png",
+    "plots/runtime_alpha.png",
+    "plots/convergence_alpha.png",
+    "plots/quality_beta.png",
+    "plots/runtime_beta.png",
+    "plots/convergence_beta.png",
+    "plots/quality_evaporation.png",
+    "plots/runtime_evaporation.png",
+    "plots/convergence_evaporation.png",
+    "plots/quality_exploration.png",
+    "plots/runtime_exploration.png",
+    "plots/convergence_exploration.png"
+  ]
+}

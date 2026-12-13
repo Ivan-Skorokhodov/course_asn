@@ -1,0 +1,245 @@
+{
+  "study": "aco_one_factor_at_a_time_v1",
+  "model": "/home/skor/as_csr_project/data/variant_a",
+  "model_built_at_utc": "2026-12-13T12:07:00.941706+00:00",
+  "dns_asn": 43832,
+  "k": 5,
+  "base": {
+    "ants": 30,
+    "iterations": 80,
+    "alpha": 1.0,
+    "beta": 2.0,
+    "evaporation": 0.15,
+    "exploration": 0.03,
+    "deposit": 1.0,
+    "elite_fraction": 0.2,
+    "best_weight": 2.0,
+    "pool": 0,
+    "batch": 256
+  },
+  "vary": [
+    "alpha",
+    "beta",
+    "evaporation",
+    "exploration"
+  ],
+  "levels": {
+    "alpha": [
+      0.0,
+      1.0,
+      2.0
+    ],
+    "beta": [
+      0.0,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "evaporation": [
+      0.05,
+      0.15,
+      0.3
+    ],
+    "exploration": [
+      0.0,
+      0.03,
+      0.1
+    ]
+  },
+  "seeds": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "target_rtt_ms": null,
+  "target_tolerance_ms": 1e-06,
+  "configs": [
+    {
+      "label": "baseline",
+      "varied_parameter": "baseline",
+      "value": null,
+      "params": {
+        "ants": 30,
+        "iterations": 80,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "evaporation": 0.15,
+        "exploration": 0.03,
+        "deposit": 1.0,
+        "elite_fraction": 0.2,
+        "best_weight": 2.0,
+        "pool": 0,
+        "batch": 256
+      }
+    },
+    {
+      "label": "alpha_0",
+      "varied_parameter": "alpha",
+      "value": 0.0,
+      "params": {
+        "ants": 30,
+        "iterations": 80,
+        "alpha": 0.0,
+        "beta": 2.0,
+        "evaporation": 0.15,
+        "exploration": 0.03,
+        "deposit": 1.0,
+        "elite_fraction": 0.2,
+        "best_weight": 2.0,
+        "pool": 0,
+        "batch": 256
+      }
+    },
+    {
+      "label": "alpha_2",
+      "varied_parameter": "alpha",
+      "value": 2.0,
+      "params": {
+        "ants": 30,
+        "iterations": 80,
+        "alpha": 2.0,
+        "beta": 2.0,
+        "evaporation": 0.15,
+        "exploration": 0.03,
+        "deposit": 1.0,
+        "elite_fraction": 0.2,
+        "best_weight": 2.0,
+        "pool": 0,
+        "batch": 256
+      }
+    },
+    {
+      "label": "beta_0",
+      "varied_parameter": "beta",
+      "value": 0.0,
+      "params": {
+        "ants": 30,
+        "iterations": 80,
+        "alpha": 1.0,
+        "beta": 0.0,
+        "evaporation": 0.15,
+        "exploration": 0.03,
+        "deposit": 1.0,
+        "elite_fraction": 0.2,
+        "best_weight": 2.0,
+        "pool": 0,
+        "batch": 256
+      }
+    },
+    {
+      "label": "beta_1",
+      "varied_parameter": "beta",
+      "value": 1.0,
+      "params": {
+        "ants": 30,
+        "iterations": 80,
+        "alpha": 1.0,
+        "beta": 1.0,
+        "evaporation": 0.15,
+        "exploration": 0.03,
+        "deposit": 1.0,
+        "elite_fraction": 0.2,
+        "best_weight": 2.0,
+        "pool": 0,
+        "batch": 256
+      }
+    },
+    {
+      "label": "beta_4",
+      "varied_parameter": "beta",
+      "value": 4.0,
+      "params": {
+        "ants": 30,
+        "iterations": 80,
+        "alpha": 1.0,
+        "beta": 4.0,
+        "evaporation": 0.15,
+        "exploration": 0.03,
+        "deposit": 1.0,
+        "elite_fraction": 0.2,
+        "best_weight": 2.0,
+        "pool": 0,
+        "batch": 256
+      }
+    },
+    {
+      "label": "evaporation_0p05",
+      "varied_parameter": "evaporation",
+      "value": 0.05,
+      "params": {
+        "ants": 30,
+        "iterations": 80,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "evaporation": 0.05,
+        "exploration": 0.03,
+        "deposit": 1.0,
+        "elite_fraction": 0.2,
+        "best_weight": 2.0,
+        "pool": 0,
+        "batch": 256
+      }
+    },
+    {
+      "label": "evaporation_0p3",
+      "varied_parameter": "evaporation",
+      "value": 0.3,
+      "params": {
+        "ants": 30,
+        "iterations": 80,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "evaporation": 0.3,
+        "exploration": 0.03,
+        "deposit": 1.0,
+        "elite_fraction": 0.2,
+        "best_weight": 2.0,
+        "pool": 0,
+        "batch": 256
+      }
+    },
+    {
+      "label": "exploration_0",
+      "varied_parameter": "exploration",
+      "value": 0.0,
+      "params": {
+        "ants": 30,
+        "iterations": 80,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "evaporation": 0.15,
+        "exploration": 0.0,
+        "deposit": 1.0,
+        "elite_fraction": 0.2,
+        "best_weight": 2.0,
+        "pool": 0,
+        "batch": 256
+      }
+    },
+    {
+      "label": "exploration_0p1",
+      "varied_parameter": "exploration",
+      "value": 0.1,
+      "params": {
+        "ants": 30,
+        "iterations": 80,
+        "alpha": 1.0,
+        "beta": 2.0,
+        "evaporation": 0.15,
+        "exploration": 0.1,
+        "deposit": 1.0,
+        "elite_fraction": 0.2,
+        "best_weight": 2.0,
+        "pool": 0,
+        "batch": 256
+      }
+    }
+  ]
+}

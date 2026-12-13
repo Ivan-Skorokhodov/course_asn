@@ -1,0 +1,19 @@
+ACO: computing single-candidate gains and preparing candidate pool...
+ACO: 6,493 candidates in pool; preparation 1.21s; 30 ants x 80 iterations; k=5
+ACO    1/80 |    1.23s elapsed (0.02s/iter) | best 46.930367 ms (4.3538%) | mean 47.598695 | diversity 90.0% | stagnation 0 | evaluated 27 unique
+ACO   20/80 |    1.45s elapsed (0.01s/iter) | best 46.774982 ms (4.6705%) | mean 47.222762 | diversity 70.0% | stagnation 7 | evaluated 380 unique
+ACO   40/80 |    1.67s elapsed (0.01s/iter) | best 46.774982 ms (4.6705%) | mean 47.130912 | diversity 53.3% | stagnation 27 | evaluated 723 unique
+ACO   60/80 |    1.89s elapsed (0.01s/iter) | best 46.774982 ms (4.6705%) | mean 47.154622 | diversity 70.0% | stagnation 47 | evaluated 1070 unique
+ACO   80/80 |    2.10s elapsed (0.01s/iter) | best 46.774982 ms (4.6705%) | mean 47.071835 | diversity 53.3% | stagnation 67 | evaluated 1382 unique
+
+Ant Colony Optimization — variant A
+DNS AS: AS43832; k=5
+Selected ASNs: AS7195, AS13335, AS14618, AS15169, AS34549
+Baseline RTT: 49.066625 ms
+Best RTT:     46.774982 ms
+Improvement:  2.291642 ms (4.670471%)
+Best first found at iteration 13 after 1.37s
+Runtime (preparation + search): 2.10s; unique evaluations: 1,382
+Sources improved: 2,454; traffic affected: 80.85%
+ACO candidate pool: 6,493 of 35,339
+Results directory: /home/skor/as_csr_project/out/aco_sensitivity_k5/runs/beta_4/seed_48

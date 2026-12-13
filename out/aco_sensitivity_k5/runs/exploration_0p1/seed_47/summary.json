@@ -1,0 +1,106 @@
+{
+  "algorithm": "rank_based_elitist_ant_system",
+  "created_at_utc": "2026-12-13T14:22:17.203208+00:00",
+  "model_dir": "/home/skor/as_csr_project/data/variant_a",
+  "dns_asn": 43832,
+  "k": 5,
+  "selected_asns": [
+    7195,
+    14618,
+    15169,
+    34549,
+    212238
+  ],
+  "candidate_contributions": [
+    {
+      "asn": 7195,
+      "standalone_gain_ms": 1.2679429098609118,
+      "marginal_gain_in_best_set_ms": 0.3343127108257349
+    },
+    {
+      "asn": 14618,
+      "standalone_gain_ms": 0.6790145957567202,
+      "marginal_gain_in_best_set_ms": 0.6079504893781049
+    },
+    {
+      "asn": 15169,
+      "standalone_gain_ms": 0.6227669971675912,
+      "marginal_gain_in_best_set_ms": 0.2486653327331041
+    },
+    {
+      "asn": 34549,
+      "standalone_gain_ms": 0.8453682459635268,
+      "marginal_gain_in_best_set_ms": 0.015344662621416205
+    },
+    {
+      "asn": 212238,
+      "standalone_gain_ms": 0.05331955563201712,
+      "marginal_gain_in_best_set_ms": 0.05094372432475325
+    }
+  ],
+  "n_added_connections": 5,
+  "baseline_mean_rtt_ms": 49.06662463751025,
+  "best_mean_rtt_ms": 46.87577751859198,
+  "improvement_ms": 2.1908471189182706,
+  "improvement_pct": 4.465045507213106,
+  "objective_sources": 3590,
+  "objective_requests_per_day": 3522929484,
+  "excluded_unreachable_sources": 7,
+  "all_candidates": 35339,
+  "candidates_with_positive_k1_gain": 6493,
+  "aco_pool_size": 6493,
+  "k1_best_reference_asn": 7195,
+  "k1_best_reference_rtt_ms": 47.79868172764934,
+  "number_of_unique_evaluations": 1852,
+  "number_of_cache_hits": 548,
+  "best_iteration": 55,
+  "timing": {
+    "preprocessing_s": 1.1349245340097696,
+    "search_s": 0.9911477930145338,
+    "total_run_s": 2.1260736100084614,
+    "time_to_best_s": 1.8271288170071784,
+    "average_iteration_s": 0.01213965556016774,
+    "unique_evaluations_per_search_second": 1868.5407091178813,
+    "result_export_s": 1.1099061429849826,
+    "total_with_export_s": 3.235979752993444
+  },
+  "final_population": {
+    "mean_rtt_ms": 47.18162233210497,
+    "std_rtt_ms": 0.31807774778674813,
+    "unique_solution_fraction": 0.9,
+    "pheromone_entropy_normalized": 0.6268988813322203
+  },
+  "parameters": {
+    "ants": 30,
+    "iterations": 80,
+    "alpha": 1.0,
+    "beta": 2.0,
+    "evaporation": 0.15,
+    "deposit": 1.0,
+    "elite_fraction": 0.2,
+    "best_weight": 2.0,
+    "exploration": 0.1,
+    "pool": 0,
+    "batch": 256,
+    "seed": 47,
+    "log_every": 20
+  },
+  "objective": "Fixed demand-weighted mean synthetic RTT for baseline-reachable sources only; no penalty",
+  "is_proven_global_optimum": false,
+  "note": "k>1 result is heuristic, not proven optimal. RTT values are synthetic; BGP path policies are not modeled. Runtime uses perf_counter wall time and depends on hardware/cache.",
+  "impact": {
+    "improved_source_count": 2454,
+    "improved_requests_per_day": 2848232629,
+    "improved_request_fraction_pct": 80.84841442145652,
+    "max_individual_rtt_improvement_ms": 17.160077187930803
+  },
+  "result_files": [
+    "summary.json",
+    "history.csv",
+    "source_impact.csv",
+    "convergence.png",
+    "time_to_quality.png",
+    "diversity.png",
+    "iteration_time.png"
+  ]
+}
